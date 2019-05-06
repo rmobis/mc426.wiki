@@ -1,0 +1,1 @@
+Eu, como usuário da DAC, gostaria de ter uma pesquisa por palavras, de modo a poder buscar solicitações abertas parecidas com a que preciso
