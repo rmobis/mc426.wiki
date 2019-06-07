@@ -1,1 +1,0 @@
-Eu, como usuário da DAC, gostaria de ter todas as minhas solicitações listadas, de modo a poder verificar se uma redmine já foi aberta
