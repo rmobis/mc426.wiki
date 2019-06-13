@@ -1,1 +1,0 @@
-Eu, como administrador do sistema, gostaria que o usuário fizesse a autenticação no sistema, de forma que fosse possível controlar quem tem acesso ao sistema.
