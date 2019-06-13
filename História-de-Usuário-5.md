@@ -1,1 +1,0 @@
-Eu, como usuário da DAC, gostaria que a lista de observadores não viesse em uma enorme lista, de modo a poder encontrar rapidamente os nomes que preciso
